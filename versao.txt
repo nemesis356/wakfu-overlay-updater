@@ -1,4 +1,4 @@
 {
-  "version": "1.7.0.0",
-  "download_url": "https://github.com/nemesis356/wakfu-overlay-updater/releases/download/v1.7.0.0/Wakfu.Damage.Meter_v1.7.0.0.zip"
+  "version": "1.7.1.0",
+  "download_url": "https://github.com/nemesis356/WakfuDamageMeter/releases/download/v1.7.1.0/Wakfu_Damage_Meter_v1.7.1.0.zip"
 }
