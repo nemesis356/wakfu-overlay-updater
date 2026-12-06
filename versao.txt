@@ -1,4 +1,4 @@
 {
-  "version": "2.0.3.0",
-  "download_url": "https://github.com/nemesis356/WakfuDamageMeter/releases/download/v2.0.3.0/Wakfu_Damage_Meter_v2.0.3.0.zip"
+  "version": "2.0.4.0",
+  "download_url": "https://github.com/nemesis356/WakfuDamageMeter/releases/download/v2.0.4.0/Wakfu_Damage_Meter_v2.0.4.0.zip"
 }
